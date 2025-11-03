@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galería de Superdeportivos</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9ca3af;--accent:#f43f5e}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071020 0%, #071827 100%); color:#e6eef6;}
+    header{padding:28px 20px;text-align:center}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;padding:20px;max-width:1200px;margin:18px auto}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.04);padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.7)}
+    .thumb{width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid rgba(255,255,255,0.03)}
+    h2{font-size:18px;margin:10px 0 6px}
+    .bio{color:var(--muted);font-size:14px;line-height:1.35}
+    table{width:100%;margin-top:10px;border-collapse:collapse;font-size:13px}
+    td{padding:6px 8px;border-top:1px dashed rgba(255,255,255,0.03)}
+    td.k{color:var(--muted);width:48%}
+    .footer{max-width:1200px;margin:14px auto;color:var(--muted);font-size:13px;padding:12px}
+    @media (min-width:1000px){.thumb{height:200px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galería — 9 Superdeportivos</h1>
+    <p class="lead">Cada tarjeta incluye una imagen, una breve biografía y especificaciones técnicas básicas. Sustituye las imágenes en la carpeta <code>images/</code> o usa URLs directas si deseas.</p>
+  </header>
+
+  <main class="grid">
+    <!-- 1 Koenigsegg Agera RS -->
+    <article class="card">
+      <img class="thumb" src="img/Koenigsegg Agera RS.jpg" alt="Koenigsegg Agera RS">
+      <h2>Koenigsegg Agera RS</h2>
+      <p class="bio">El Agera RS es una edición extrema del Agera, enfocado a máxima potencia, ligereza y aerodinámica — diseñado y fabricado por Koenigsegg en Suecia para establecer récords de velocidad.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>5.0 L V8 biturbo</td></tr>
+        <tr><td class="k">Potencia</td><td>~1,160 - 1,360 hp (según configuración y combustible)</td></tr>
+        <tr><td class="k">Par</td><td>~1,200 Nm (estimado, según tune)</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~2.8 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>~447 km/h (récords y variantes)</td></tr>
+        <tr><td class="k">Peso</td><td>~1,420 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2015–2018 (varía por unidad)</td></tr>
+      </table>
+    </article>
+
+    <!-- 2 Koenigsegg Jesko -->
+    <article class="card">
+      <img class="thumb" src="img/Koenigsegg Jesko.jpg" alt="Koenigsegg Jesko">
+      <h2>Koenigsegg Jesko</h2>
+      <p class="bio">El Jesko es el sucesor técnico del Agera: enfocado a rendimiento en pista y estabilidad a altas velocidades. Destaca por su transmisión de 9 velocidades y aerodinámica activa.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>5.0 L V8 biturbo</td></tr>
+        <tr><td class="k">Potencia</td><td>~1,280 hp (con E85)</td></tr>
+        <tr><td class="k">Par</td><td>~1,000 Nm</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~2.5 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>Diseñado >483 km/h (teórico, dependiendo de desarrollo)</td></tr>
+        <tr><td class="k">Peso</td><td>~1,420 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2019–presente</td></tr>
+      </table>
+    </article>
+
+    <!-- 3 Bugatti Chiron Super Sport / Chiron SS -->
+    <article class="card">
+      <img class="thumb" src="img/Bugatti Chiron Super Sport.jpg" alt="Bugatti Chiron Super Sport">
+      <h2>Bugatti Chiron Super Sport</h2>
+      <p class="bio">El Chiron Super Sport es una variante orientada a velocidad alta de la saga Chiron; usa el enorme motor W16 de Bugatti y materiales de lujo, buscando máximas prestaciones y confort.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>8.0 L W16 4 turbocompresores</td></tr>
+        <tr><td class="k">Potencia</td><td>~1,577 - 1,600 hp (varía por versión)</td></tr>
+        <tr><td class="k">Par</td><td>~1,600 Nm</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~2.4 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>Limitada electrónicamente; versiones récord superaron los 490 km/h</td></tr>
+        <tr><td class="k">Peso</td><td>~1,998 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2016–presente (familia Chiron; variantes posteriores)</td></tr>
+      </table>
+    </article>
+
+    <!-- 4 Koenigsegg Gemera -->
+    <article class="card">
+      <img class="thumb" src="img/Koenigsegg Gemera.jpg" alt="Koenigsegg Gemera">
+      <h2>Koenigsegg Gemera</h2>
+      <p class="bio">El Gemera es el primer "Mega-GT" de cuatro plazas de Koenigsegg: un híbrido con el innovador motor 3 cilindros Freevalve (Tiny Friendly Giant) combinado con motores eléctricos para ofrecer enorme par y eficiencia.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>1.9–2.0 L 3-cilindros Freevalve + 3 motores eléctricos</td></tr>
+        <tr><td class="k">Potencia</td><td>~1,700 hp (combinada, según configuración)</td></tr>
+        <tr><td class="k">Par</td><td>~3,500 Nm (combinado en rueda, cifra de transmisión)</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~1.9 s (según Koenigsegg, estimado real)</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>~400+ km/h (teórico, según configuración)</td></tr>
+        <tr><td class="k">Peso</td><td>~1,850 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2021–presente</td></tr>
+      </table>
+    </article>
+
+    <!-- 5 Ferrari LaFerrari -->
+    <article class="card">
+      <img class="thumb" src="img/Ferrari LaFerrari.jpg" alt="Ferrari LaFerrari">
+      <h2>Ferrari LaFerrari</h2>
+      <p class="bio">LaFerrari es el hiperdeportivo híbrido de Ferrari que combina un V12 con un sistema HY-KERS eléctrico para ofrecer prestaciones extremas y tecnología derivada de la F1.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>6.3 L V12 atmosférico + motor eléctrico</td></tr>
+        <tr><td class="k">Potencia</td><td>~950 hp (combinada)</td></tr>
+        <tr><td class="k">Par</td><td>~900 Nm (combinado aproximado)</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~2.6 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>>350 km/h</td></tr>
+        <tr><td class="k">Peso</td><td>~1,585 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2013–2016 (edición limitada)</td></tr>
+      </table>
+    </article>
+
+    <!-- 6 Porsche 911 GT3 RS -->
+    <article class="card">
+      <img class="thumb" src="img/Porsche 911 gt3 rs.jpg" alt="Porsche 911 GT3 RS">
+      <h2>Porsche 911 GT3 RS</h2>
+      <p class="bio">El GT3 RS es la versión pista-pura del 911, con motor atmosférico de alta respuesta y una puesta a punto para circuito: aerodinámica agresiva y chasis ligero.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>4.0 L bóxer atmosférico (6 cilindros)</td></tr>
+        <tr><td class="k">Potencia</td><td>~520 hp</td></tr>
+        <tr><td class="k">Par</td><td>~470 Nm</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~3.2 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>~312 km/h</td></tr>
+        <tr><td class="k">Peso</td><td>~1,430 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2015–presente (variantes: 991/992)</td></tr>
+      </table>
+    </article>
+
+    <!-- 7 McLaren P1 -->
+    <article class="card">
+      <img class="thumb" src="img/McLaren P1.jpg" alt="McLaren P1">
+      <h2>McLaren P1</h2>
+      <p class="bio">El P1 es el hiperdeportivo híbrido de McLaren, diseñado para unir la experiencia de competición con la carretera, con gran explícito uso de aerodinámica activa y un tren motriz híbrido potente.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>3.8 L V8 biturbo + motor eléctrico</td></tr>
+        <tr><td class="k">Potencia</td><td>~903 bhp (combinada)</td></tr>
+        <tr><td class="k">Par</td><td>~900 Nm (combinado aproximado)</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~2.8 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>~350 km/h</td></tr>
+        <tr><td class="k">Peso</td><td>~1,490 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2013–2015 (edición limitada)</td></tr>
+      </table>
+    </article>
+
+    <!-- 8 McLaren Senna -->
+    <article class="card">
+      <img class="thumb" src="img/McLaren Senna.jpg" alt="McLaren Senna">
+      <h2>McLaren Senna</h2>
+      <p class="bio">La Senna está enfocada al rendimiento en circuito puro, con el objetivo de ofrecer la experiencia más centrada en piloto que McLaren haya creado en su era moderna.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>4.0 L V8 biturbo</td></tr>
+        <tr><td class="k">Potencia</td><td>~789 hp</td></tr>
+        <tr><td class="k">Par</td><td>~800 Nm</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~2.8 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>~335 km/h</td></tr>
+        <tr><td class="k">Peso</td><td>~1,198 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2018–2020 (edición limitada)</td></tr>
+      </table>
+    </article>
+
+    <!-- 9 Lamborghini Huracán EVO Spyder -->
+    <article class="card">
+      <img class="thumb" src="img/lamborghini huracan.jpg" alt="Lamborghini Huracán EVO Spyder">
+      <h2>Lamborghini Huracán EVO Spyder</h2>
+      <p class="bio">El Huracán EVO Spyder es la variante descapotable del EVO: un V10 atmosférico y enfoque en respuesta inmediata, con el sonido característico del V10 de Lamborghini.</p>
+      <table>
+        <tr><td class="k">Motor</td><td>5.2 L V10 atmosférico</td></tr>
+        <tr><td class="k">Potencia</td><td>~640 hp</td></tr>
+        <tr><td class="k">Par</td><td>~600 Nm</td></tr>
+        <tr><td class="k">0–100 km/h</td><td>~3.1 s</td></tr>
+        <tr><td class="k">Vel. máxima</td><td>~325 km/h</td></tr>
+        <tr><td class="k">Peso</td><td>~1,542 kg</td></tr>
+        <tr><td class="k">Años de producción</td><td>2019–presente (variantes EVO)</td></tr>
+      </table>
+    </article>
+
+  </main>
+
+  <div class="footer"></div>
+</body>
+</html>
